@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Data
+Masters Pool 2026.xlsx
+data/
+
+# OS
+.DS_Store
+
+# Streamlit
+.streamlit/
